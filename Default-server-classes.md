@@ -1,7 +1,7 @@
-* "Player",
-* "Door",
-* "NPC",
-* "Object",
-* "Pickup",
-* "Text3D",
-* "Vehicle",
+* Player
+* Door
+* NPC
+* Object
+* Pickup
+* Text3D
+* Vehicle
