@@ -31,6 +31,7 @@ end)
 
 ### On OOP loaded
 ```lua
+-- server, client
 function ON_OOP_LOADED()
    -- stuff
 end
@@ -38,6 +39,7 @@ end
 
 ### Check if OOP is loaded
 ```lua
+-- server, client
 if OOP_Loaded then
    -- stuff
 end
