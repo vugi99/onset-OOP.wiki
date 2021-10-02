@@ -45,4 +45,9 @@ if OOP_Loaded then
 end
 ```
 
+### You can't pass the classes into the events and exported functions, just pass the id
+```lua
+CallEvent("Somethin", class.id)
+```
+
 ### Class variables are not shared between packages and between client and server, these are removed when the class is destroyed so when the thing is destroyed serverside AND when the thing is STREAMED OUT / Destroyed clientside
