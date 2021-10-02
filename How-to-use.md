@@ -14,8 +14,9 @@ class.test_var = 20
 
 ### Create functions are overwritten to return the classes
 ```lua
-local obj = CreateObject(1, 0, 0, 0)
+local obj = CreateObject(1, 0, 0, 0) -- returns class
 print(obj.id)
+local obj = _CreateObject(1, 0, 0, 0) -- returns id
 ```
 
 ### Class variables are not shared between packages and between client and server, these are removed when the class is destroyed so when the thing is destroyed serverside AND when the thing is STREAMED OUT / Destroyed clientside
