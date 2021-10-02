@@ -29,4 +29,18 @@ AddEvent("OnPlayerJoin", function(ply)
 end)
 ```
 
+### On OOP loaded
+```lua
+function ON_OOP_LOADED()
+   -- stuff
+end
+```
+
+### Check if OOP is loaded
+```lua
+if OOP_Loaded then
+   -- stuff
+end
+```
+
 ### Class variables are not shared between packages and between client and server, these are removed when the class is destroyed so when the thing is destroyed serverside AND when the thing is STREAMED OUT / Destroyed clientside
