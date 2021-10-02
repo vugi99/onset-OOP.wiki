@@ -1,1 +1,1 @@
-Welcome to the onset-OOP wiki!
+# [Setup](https://github.com/vugi99/onset-OOP/wiki/Setup)
