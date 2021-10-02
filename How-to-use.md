@@ -19,4 +19,14 @@ print(obj.id)
 local objid = _CreateObject(1, 0, 0, 0) -- returns id
 ```
 
+### Using OOP with events
+```lua
+AddEvent("OnPlayerJoin", function(ply)
+    ply = OOP_IDToClass(ply, "Player")
+    if ply then
+        print("OnPlayerJoin:OOP_IDToClass", ply.id)
+    end
+end)
+```
+
 ### Class variables are not shared between packages and between client and server, these are removed when the class is destroyed so when the thing is destroyed serverside AND when the thing is STREAMED OUT / Destroyed clientside
