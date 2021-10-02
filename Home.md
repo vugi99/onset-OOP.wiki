@@ -3,3 +3,4 @@
 # [How to use](https://github.com/vugi99/onset-OOP/wiki/How-to-use)
 # [Default Server Classes](https://github.com/vugi99/onset-OOP/wiki/Default-Server-Classes)
 # [Default Client Classes](https://github.com/vugi99/onset-OOP/wiki/Default-Client-Classes)
+# [OOP functions](https://github.com/vugi99/onset-OOP/wiki/OOP-functions)
