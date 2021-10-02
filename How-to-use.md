@@ -2,6 +2,11 @@
 
 ### The functions names are the default function name without the class name (example : SetPlayerLocation() --> ply:SetLocation())
 
+### Get the entity id : 
+```lua
+class.id
+```
+
 ### Calling a function example : 
 ```lua
 class:GetDimension()
