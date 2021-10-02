@@ -1,6 +1,6 @@
 ### There isn't any list of functions for each class because the functions are generated, so if Talos makes an update (really ?) the new functions will appear in the classes
 
-### The function name is the default function name without the class name (example : SetPlayerLocation() --> ply:SetLocation())
+### The functions names is the default function name without the class name (example : SetPlayerLocation() --> ply:SetLocation())
 
 ### Calling a function example : 
 ```lua
