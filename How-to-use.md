@@ -1,0 +1,13 @@
+### There isn't any list of functions for each class because the functions are generated, so if Talos makes an update (really ?) the new functions will appear in the classes
+
+### Calling a function example : 
+```lua
+class:GetDimension()
+```
+
+### Set a class variable : 
+```lua
+class.test_var = 20
+```
+
+### Class variables are not shared between packages and between client and server, these are removed when the class is destroyed so when the thing is destroyed serverside AND when the thing is STREAMED OUT / Destroyed clientside
